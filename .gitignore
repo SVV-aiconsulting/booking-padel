@@ -1,0 +1,35 @@
+# Секреты и локальная конфигурация (не публиковать)
+.env
+.env.local
+.env.*.local
+
+# Виртуальное окружение Python
+venv/
+.venv/
+
+# Кэш и артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE и редакторы
+.idea/
+.vscode/
+.cursor/
+*.swp
+*~
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
